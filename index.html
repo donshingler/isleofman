@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Road to the Mountain — Isle of Man TT</title>
+  <meta name="description" content="A presentation: two trips, one island. A ride around Ireland, then the Isle of Man TT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="progress"></div>
+
+  <nav class="topnav scrolled" id="topnav">
+    <span class="brand">ISLE&nbsp;OF&nbsp;MAN&nbsp;<b>TT</b></span>
+    <span class="deck-stage" id="stageLabel">The math</span>
+  </nav>
+
+  <main class="deck" id="deck">
+
+    <!-- 00 — title + bios -->
+    <section class="slide bio-slide center-slide" data-stage="The riders">
+      <div class="wrap reveal">
+        <p class="eyebrow">Touratech Adventure Series &middot; Ireland + Isle of Man TT &middot; 2025</p>
+        <h2 class="bio-title">The Road to the Mountain</h2>
+        <div class="bio-grid">
+          <article class="bio">
+            <h3>Don Shingler</h3>
+            <p class="bio-role">Seattle adventure motorcyclist &middot; Boeing engineer &middot; Ski Patroller &middot; Search &amp; Rescue</p>
+            <p>His rides focus on real-world problem solving&mdash;navigating remote terrain, adapting to the
+              unexpected, and operating without a fixed plan. His travels include riding through Cuba, circling
+              Ireland and Northern Ireland with a stop at the Isle of Man TT, reaching the Arctic Ocean,
+              navigating the Yukon, breaking down in Baja, and exploring the BDRs. Don's talks highlight
+              decision-making under pressure, balancing preparation with adaptability, and why the best
+              adventures often begin when things don't go as planned.</p>
+          </article>
+          <article class="bio">
+            <h3>Justin Leigh</h3>
+            <p class="bio-role">Tech entrepreneur &middot; adventure motorcyclist</p>
+            <p>He rides for the experience, not the itinerary. Drawn to unfamiliar places and unpredictable
+              conditions, he embraces travel that requires quick thinking, adaptability, and a willingness to
+              figure things out on the fly. His journeys have taken him across remote regions, international
+              borders, and environments where plans rarely go as expected. Whether navigating backroads,
+              tackling long-distance routes, or integrating into local cultures, Justin focuses on staying
+              present and making the most of whatever the ride delivers. In his presentations, he shares a
+              grounded perspective on adventure riding&mdash;less about perfection, more about mindset,
+              resilience, and moving forward when things get uncertain.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — the math -->
+    <section class="slide beat-life" data-stage="The math">
+      <div class="wrap reveal">
+        <p class="eyebrow">Start here</p>
+        <div class="life-stats">
+          <div class="ls"><span class="num" data-count="82">0</span><span class="lbl">years to live</span></div>
+          <div class="ls dim"><span class="num" data-count="50">0</span><span class="lbl">years to ride</span></div>
+          <div class="ls hot"><span class="num" data-count="1">0</span><span class="lbl">great trip a year</span></div>
+        </div>
+        <p class="beat-line">Do the math. You don't get that many.</p>
+      </div>
+    </section>
+
+    <!-- 02 — the question -->
+    <section class="slide beat-where" data-stage="The question">
+      <div class="wrap reveal" id="whereText">
+        <h2 class="ask">If you could ride anywhere on Earth&mdash;<br />once a year&mdash;<span class="accent">where would you go?</span></h2>
+        <div class="reel-word"><span id="destReel">Patagonia</span></div>
+      </div>
+      <video class="where-video" id="whereVideo" playsinline preload="auto" poster="assets/image23.jpg">
+        <source src="assets/iom_reveal.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <!-- 03 — the process -->
+    <section class="slide beat-how center-slide" data-stage="The process">
+      <div class="wrap reveal">
+        <p class="eyebrow">The process</p>
+        <h2 class="big">Destination set.<br />Now &mdash; <span class="accent">what else can we pack in?</span></h2>
+        <p class="lede">Once you know where you're going, the real game begins: how much trip can you build
+          around it? We had <b>ten days</b>. Enough to ride the Isle of Man TT
+          <em>and</em> get to experience Ireland and Northern Ireland in a single run.</p>
+        <p class="how-close">The catch: an overnight ferry across the North Atlantic.<br /><span class="accent">Both ways.</span></p>
+        <div class="plan-stats">
+          <div class="psx"><span class="ps-num">10</span><span class="ps-lbl">days</span></div>
+          <div class="psx"><span class="ps-num">2</span><span class="ps-lbl">overnight ferries</span></div>
+          <div class="psx"><span class="ps-num">3</span><span class="ps-lbl">currencies</span></div>
+          <div class="psx"><span class="ps-num">3</span><span class="ps-lbl">countries</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — transition: the trip starts (split Ireland | Isle of Man) -->
+    <section class="slide split-trans" data-stage="The trip starts">
+      <div class="split-head reveal">
+        <p class="eyebrow">The trip starts</p>
+        <h2 class="split-title">Three riders. <span class="accent">Two islands.</span><br />Three Himalayans.</h2>
+      </div>
+      <div class="split-grid">
+        <div class="split-side" data-bg="assets/image6.jpg">
+          <div class="split-scrim"></div>
+          <div class="split-body reveal">
+            <span class="split-num">Trip One</span>
+            <h3>Ireland</h3>
+            <p>The ride. Dublin to Belfast &mdash; wet roads, coast roads, long days. The road sets the rhythm.</p>
+          </div>
+        </div>
+        <div class="split-vs">&rarr;</div>
+        <div class="split-side hot" data-bg="assets/image23.jpg">
+          <div class="split-scrim"></div>
+          <div class="split-body reveal">
+            <span class="split-num">Trip Two</span>
+            <h3>Isle of Man</h3>
+            <p>The race. A crossing to the Island, TT week, and the Mountain Course. The road delivers the point.</p>
+          </div>
+        </div>
+      </div>
+      <div class="split-foot reveal">
+        The riders come first, but the Royal Enfields set the pace &mdash; simple rental bikes, enough horsepower to keep moving, not enough to make anything easy.
+        <b>Royal Enfield Himalayan 450 &middot; 452cc &middot; 40 HP</b>
+      </div>
+    </section>
+
+    <!-- ============ ACT I — IRELAND ============ -->
+    <section class="slide act panel act-tr" data-bg="assets/image6.jpg" data-stage="Act I — Ireland">
+      <div class="panel-scrim"></div>
+      <div class="wrap reveal act-inner">
+        <p class="act-num">Act I</p>
+        <h2 class="act-title">Around<br />Ireland</h2>
+        <p class="act-sub">The ride &middot; Dublin &rarr; Belfast &middot; May 30 &ndash; Jun 5</p>
+      </div>
+    </section>
+
+    <!-- 07 — the route: full-bleed map + details box (consolidated) -->
+    <section class="slide days-slide" data-stage="The route">
+      <img class="days-bg" src="assets/image8.png" alt="Route map: Dublin across Ireland to Belfast and the ferry to the Isle of Man." />
+      <div class="wrap reveal">
+        <div class="days-box">
+          <p class="eyebrow">Day by day &middot; Ireland + Northern Ireland</p>
+          <h2 class="big">A ride around the Isle.</h2>
+          <ol class="route-list days-list">
+            <li><span class="r-date">May 30</span> Seattle &rarr; London &rarr; <b>Dublin</b></li>
+            <li><span class="r-date">May 31</span> <b>Dublin</b> &mdash; the Guinness Storehouse, Temple Bar, jet-lag reset</li>
+            <li><span class="r-date">Jun 1</span> Dublin &rarr; <b>Tullamore</b> &rarr; <b>Galway</b></li>
+            <li><span class="r-date">Jun 2</span> Galway &rarr; <b>Carna</b> &rarr; <b>Clifden</b> <em>(Connemara)</em></li>
+            <li><span class="r-date">Jun 3</span> Clifden &rarr; <b>Sligo</b> &rarr; <b>Donegal</b> &rarr; <b>Dunlewey</b></li>
+            <li><span class="r-date">Jun 4</span> Dunlewey &rarr; <b>Bushmills</b> &rarr; <b>Giant's Causeway</b> &rarr; <b>Dark Hedges</b> &rarr; <b>Carnlough</b></li>
+            <li><span class="r-date">Jun 5</span> Carnlough &rarr; <b>Carrickfergus</b> &rarr; <b>Belfast</b> &rarr; ferry &rarr; <b>Douglas</b></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 — Ireland highlights -->
+    <section class="slide dark center-slide ireland-hl" data-stage="Ireland highlights">
+      <div class="wrap reveal">
+        <p class="eyebrow">Ireland, frame by frame</p>
+        <h2 class="big">Slow bikes. Big country.</h2>
+        <div class="trip-grid">
+          <figure><img src="assets/image3_flip.jpg" alt="The three riders in front of the Guinness St James's Gate sign." loading="lazy" /><figcaption>St James's Gate</figcaption></figure>
+          <figure><img src="assets/image10.JPG" alt="Guinness in Dublin." loading="lazy" /><figcaption>Dublin</figcaption></figure>
+          <figure><img src="assets/image12_fix.jpg" alt="The three riders in front of Donegal Castle." loading="lazy" /><figcaption>The three of us</figcaption></figure>
+          <figure><img src="assets/image6.jpg" alt="Himalayans at a coastal viewpoint." loading="lazy" /><figcaption>Connemara coast</figcaption></figure>
+          <figure><img src="assets/image5.jpg" alt="Bikes parked on an Irish high street, Matt on the sidewalk." loading="lazy" /><figcaption>On the high street</figcaption></figure>
+          <figure><img src="assets/image16.jpg" alt="Belfast murals and peace walls." loading="lazy" /><figcaption>Belfast murals</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 — Gaelic Football (Ireland culture) -->
+    <section class="slide panel gaa-slide" data-stage="Gaelic Football">
+      <video class="bg-video gaa-video" muted loop playsinline preload="auto" poster="assets/image14.JPG">
+        <source src="assets/media1.MOV" type="video/mp4" />
+      </video>
+      <div class="panel-scrim"></div>
+      <div class="wrap reveal">
+        <p class="eyebrow">A roadside detour</p>
+        <h2 class="big">We sheltered from the rain<br />and found <span class="accent">Gaelic Football.</span></h2>
+        <div class="gaa-body">
+          <p>Riding westbound through Galway under a relentless downpour, we ducked into a local stadium
+            to dry our gear &mdash; and ended up watching what looked like an organized riot on grass.</p>
+          <ul class="gaa-rules">
+            <li><b>Not soccer.</b> Round ball, but you carry it &mdash; bounce or "solo" every four steps.</li>
+            <li><b>Score over the bar</b> for 1 point; <b>into the net</b> for 3.</li>
+            <li>Soccer, rugby, basketball and chaos &mdash; with a highly organized Irish cousin.</li>
+          </ul>
+          <p class="gaa-tie">The sheer speed and intensity of these amateur players was the perfect prelude
+            to the impossible speeds we were about to witness on the Isle of Man.</p>
+          <p class="gaa-sidenote">Side note: the star player is also a prominent sheep herder in the area.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACT II — ISLE OF MAN ============ -->
+    <section class="slide act panel" data-bg="assets/image23.jpg" data-stage="Act II — Isle of Man">
+      <div class="panel-scrim"></div>
+      <div class="wrap reveal act-inner">
+        <p class="act-num">Act II</p>
+        <h2 class="act-title">The Isle<br />of Man TT</h2>
+        <p class="act-sub">The race &middot; Douglas + the Mountain Course &middot; Jun 5 &ndash; 8</p>
+      </div>
+    </section>
+
+    <!-- 11 — why it matters -->
+    <section class="slide panel" data-bg="assets/image22.jpg" data-stage="Why it matters">
+      <div class="panel-scrim"></div>
+      <div class="wrap reveal">
+        <p class="eyebrow">Why it matters</p>
+        <h2 class="big">The most dangerous race<br />on Earth is run on a road<br />you can drive to lunch on.</h2>
+        <p class="lede">No circuit. No grandstands. The island's own public roads &mdash; stone walls, hedgerows,
+          village houses &mdash; closed for a few hours and turned into the fastest racetrack in motorsport.
+          You stand on the verge. The bike arrives, turns the road into pure sound, and is already gone.</p>
+        <div class="statbar">
+          <div class="stat"><span class="num" data-count="1907">1907</span><span class="lbl">First run</span></div>
+          <div class="stat"><span class="num" data-count="37.73">0</span><span class="lbl">Miles per lap</span></div>
+          <div class="stat"><span class="num" data-count="200">0</span><span class="lbl">+ corners</span></div>
+          <div class="stat"><span class="num" data-count="136">0</span><span class="lbl">+ mph lap avg</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 — history -->
+    <section class="slide dark center-slide" data-stage="The history">
+      <div class="wrap reveal">
+        <p class="eyebrow">The history</p>
+        <h2 class="big">A century of road racing.</h2>
+        <div class="timeline">
+          <div class="t-item"><span class="t-year">1907</span><div class="t-body"><h3>The first Tourist Trophy</h3><p>A flat-out time trial on ordinary island roads, where mainland racing was banned. It stuck.</p></div></div>
+          <div class="t-item"><span class="t-year">1911</span><div class="t-body"><h3>Onto the Mountain</h3><p>Racing moved to the 37.73-mile Snaefell Mountain Course &mdash; sea level, over the spine, and back.</p></div></div>
+          <div class="t-item"><span class="t-year">1957&ndash;</span><div class="t-body"><h3>Legends made and lost</h3><p>From Mike Hailwood to Joey Dunlop &mdash; 26-time winner and the event's patron saint.</p></div></div>
+          <div class="t-item"><span class="t-year">Today</span><div class="t-body"><h3>Faster than ever</h3><p>Peter Hickman holds the outright lap record at an average of more than 136 mph &mdash; on public road.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 — the bikes -->
+    <section class="slide dark center-slide" data-stage="The bikes">
+      <div class="wrap reveal">
+        <p class="eyebrow">The bikes</p>
+        <h2 class="big">Two machines. Opposite ends of the universe.</h2>
+        <div class="bike-split">
+          <article class="bike-card">
+            <img src="assets/image6.jpg" alt="Two Royal Enfield Himalayans at a coastal viewpoint." loading="lazy" />
+            <div class="bike-meta">
+              <h3>Royal Enfield Himalayan 450</h3>
+              <p class="bike-spec">452cc &middot; 40 HP &middot; single</p>
+              <p>Simple, loaded, never overpowered. Slow enough to notice everything, rugged enough to keep going.</p>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img src="assets/tt_racer.jpg" alt="An Isle of Man TT race bike leaned over at speed between stone walls on a closed public road." loading="lazy" />
+            <div class="bike-meta">
+              <h3>The TT machines</h3>
+              <p class="bike-spec">1000cc &middot; 230+ HP &middot; 200 mph</p>
+              <p>Built for one thing. After ten days at Himalayan pace, their speed didn't feel fast &mdash; it felt impossible.</p>
+            </div>
+          </article>
+        </div>
+        <p class="photo-credit">TT race photo: Jonathan Camp / Wikimedia Commons, CC BY-SA 2.0</p>
+      </div>
+    </section>
+
+    <!-- 15 — the reel -->
+    <section class="slide reel-section" data-stage="The reel">
+      <div class="reel-head reveal">
+        <p class="eyebrow">The reel</p>
+        <h2 class="big">Public road. Race speed.</h2>
+      </div>
+      <div class="reel-grid">
+        <figure class="reel-video">
+          <video controls preload="metadata" playsinline poster="assets/image20.jpg"><source src="assets/reel_left.mp4" type="video/mp4" /></video>
+          <figcaption>Flat out between the hedges</figcaption>
+        </figure>
+        <figure class="reel-video">
+          <video controls preload="metadata" playsinline poster="assets/image22.jpg"><source src="assets/media2.MOV" type="video/mp4" /></video>
+          <figcaption>Roadside vantage, race-week pace</figcaption>
+        </figure>
+        <figure class="reel-video">
+          <video controls preload="metadata" playsinline poster="assets/image9.jpeg"><source src="assets/reel3.mp4" type="video/mp4" /></video>
+          <figcaption>Gone before you hear it</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 16 — gallery -->
+    <section class="slide gallery-slide" data-stage="The gallery">
+      <div class="collage" id="collage">
+        <div class="frame frame-top"><img alt="" /><img alt="" /></div>
+        <div class="frame frame-right"><img alt="" /><img alt="" /></div>
+        <div class="frame frame-bottom"><img alt="" /><img alt="" /></div>
+        <div class="frame frame-left"><img alt="" /><img alt="" /></div>
+      </div>
+      <div class="gallery-head reveal">
+        <p class="eyebrow">The gallery</p>
+        <h2 class="big">From the saddle.</h2>
+      </div>
+    </section>
+
+    <!-- 17 — close -->
+    <section class="slide dark center-slide" data-stage="Thank you">
+      <div class="wrap reveal" style="text-align:center;margin:0 auto">
+        <p class="foot-title">THE ROAD TO THE MOUNTAIN</p>
+        <p class="lede center close-line">Two trips. Two islands. After days on slow, loaded bikes in the rain,
+          another great adventure lived.</p>
+        <p class="foot-small">Don Shingler &middot; Justin Leigh &middot; Matt Rhodes &mdash; TT week 2025</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Deck controls -->
+  <div class="deck-ui" id="deckUI">
+    <button class="deck-btn" id="navPrev" aria-label="Previous slide">&#8249;</button>
+    <span class="deck-count"><b id="curNum">1</b><i>/</i><span id="totalNum">17</span></span>
+    <button class="deck-btn" id="navNext" aria-label="Next slide">&#8250;</button>
+    <button class="deck-btn deck-fs" id="fsBtn" aria-label="Toggle fullscreen">&#9974;</button>
+  </div>
+  <div class="deck-hint" id="deckHint">Click, &rarr; or Space to advance &middot; press N for notes</div>
+  <div class="deck-dots" id="deckDots"></div>
+
+  <!-- Presenter notes -->
+  <aside class="notes-panel" id="notesPanel" aria-hidden="true">
+    <header class="notes-head"><span id="notesStage">Notes</span><button id="notesClose" aria-label="Close notes">&times;</button></header>
+    <div class="notes-body" id="notesBody"></div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img id="lbImg" src="" alt="" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
