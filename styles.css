@@ -182,6 +182,24 @@ a{color:inherit;text-decoration:none}
 }
 .lede{font-size:clamp(1.02rem,2vw,1.25rem);max-width:760px;color:#ddd9d0;font-weight:300}
 .lede.center{margin-left:auto;margin-right:auto;text-align:center}
+.thread-line{
+  margin-top:clamp(20px,3vh,32px);
+  max-width:780px;
+  font-family:var(--cond);
+  font-size:clamp(1.15rem,2.7vw,1.9rem);
+  font-weight:400;
+  color:var(--accent2);
+  line-height:1.25;
+}
+.thread-line.compact{
+  margin:0 0 18px;
+  font-size:clamp(1rem,1.8vw,1.25rem);
+}
+.thread-line.center{
+  margin-left:auto;
+  margin-right:auto;
+  text-align:center;
+}
 
 /* ---------- panel (image background) sections ---------- */
 .panel{
@@ -210,6 +228,44 @@ a{color:inherit;text-decoration:none}
   text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;color:var(--muted);
 }
 @media(max-width:640px){.statbar{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- ferry hinge ---------- */
+.ferry-slide .panel-scrim{
+  background:
+    linear-gradient(90deg,rgba(8,9,10,.92) 0%,rgba(8,9,10,.62) 52%,rgba(8,9,10,.35) 100%),
+    radial-gradient(80% 70% at 70% 45%,rgba(255,90,31,.18),transparent 60%);
+}
+.hinge-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  max-width:760px;
+  margin-top:42px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+.hinge-grid div{
+  background:rgba(10,11,12,.74);
+  padding:24px 18px;
+}
+.hinge-grid strong{
+  display:block;
+  font-family:var(--display);
+  text-transform:uppercase;
+  font-size:clamp(1.55rem,3.5vw,2.7rem);
+  line-height:1;
+  color:var(--accent2);
+}
+.hinge-grid span{
+  display:block;
+  margin-top:10px;
+  font-family:var(--cond);
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  font-size:.72rem;
+  color:var(--muted);
+}
+@media(max-width:760px){.hinge-grid{grid-template-columns:1fr}}
 
 /* ---------- timeline ---------- */
 .timeline{margin-top:56px;border-left:2px solid var(--line);padding-left:clamp(20px,4vw,42px)}
