@@ -355,18 +355,17 @@ html,body{height:100%;overflow:hidden}
   font-weight:850;
   line-height:1;
   letter-spacing:.02em;
-  cursor:pointer;
+  cursor:default;
   box-shadow:0 14px 34px rgba(0,0,0,.22);
   backdrop-filter:blur(8px);
   transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease;
 }
 .speaker-toggle:hover,
 .speaker-toggle:focus-visible{
-  background:var(--accent2);
-  border-color:var(--accent2);
-  color:#17140a;
+  background:rgba(12,13,15,.76);
+  border-color:rgba(255,255,255,.24);
+  color:var(--paper);
   outline:none;
-  transform:translateY(-1px);
 }
 .speaker-toggle[data-speaker="Justin"]{
   border-color:rgba(255,176,0,.66);
@@ -374,7 +373,8 @@ html,body{height:100%;overflow:hidden}
 }
 .speaker-toggle[data-speaker="Justin"]:hover,
 .speaker-toggle[data-speaker="Justin"]:focus-visible{
-  color:#17140a;
+  border-color:rgba(255,176,0,.66);
+  color:var(--accent2);
 }
 /* hero & panels fill edge-to-edge behind the chrome */
 .slide.hero,.slide.panel{padding:0}
